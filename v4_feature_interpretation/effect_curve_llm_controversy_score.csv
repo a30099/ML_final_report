@@ -1,0 +1,4 @@
+﻿feature,feature_value,mean_pred_hot_probability,mean_pred_comment_count
+llm_controversy_score,0.0,0.1148127747236017,60.617026524397644
+llm_controversy_score,1.0,0.1148127747236017,61.17271702735666
+llm_controversy_score,2.0,0.11504976898963244,62.691048160167796

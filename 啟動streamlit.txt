@@ -1,0 +1,3 @@
+準備 V3 模型檔:model_bundle.joblib
+pip install requests beautifulsoup4
+streamlit run streamlit_ptt_stock_demo_url_autofill.py

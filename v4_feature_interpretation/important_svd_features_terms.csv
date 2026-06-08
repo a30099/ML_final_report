@@ -1,0 +1,889 @@
+﻿svd_feature,source,component,side,rank,term,loading
+title_nlp_svd_001,title,1,positive_loading,1,新聞,0.2700836635963493
+title_nlp_svd_001,title,1,positive_loading,2,[新聞,0.15929190982388935
+title_nlp_svd_001,title,1,positive_loading,3,[新,0.15929190982388935
+title_nlp_svd_001,title,1,positive_loading,4,[新聞],0.15929190982388935
+title_nlp_svd_001,title,1,positive_loading,5,新聞],0.15929000725113882
+title_nlp_svd_001,title,1,positive_loading,6,聞],0.15929000725113882
+title_nlp_svd_001,title,1,positive_loading,7, [新,0.15927995994514413
+title_nlp_svd_001,title,1,positive_loading,8, [新聞,0.15927995994514413
+title_nlp_svd_001,title,1,positive_loading,9,聞 ,0.15920341552800862
+title_nlp_svd_001,title,1,positive_loading,10,新聞 ,0.15916602183164857
+title_nlp_svd_001,title,1,positive_loading,11,新聞] ,0.15855943722930044
+title_nlp_svd_001,title,1,positive_loading,12,聞] ,0.15855943722930044
+title_nlp_svd_001,title,1,negative_loading,1,/03/,0.00016125001103418584
+title_nlp_svd_001,title,1,negative_loading,2,03/,0.00016125001103418584
+title_nlp_svd_001,title,1,negative_loading,3,準 4月,0.00017530357441483088
+title_nlp_svd_001,title,1,negative_loading,4,標準 4,0.00017530357441483088
+title_nlp_svd_001,title,1,negative_loading,5,準 4,0.00017530357441483088
+title_nlp_svd_001,title,1,negative_loading,6,4/03,0.000182955520809512
+title_nlp_svd_001,title,1,negative_loading,7,準 7月,0.0002035309082729769
+title_nlp_svd_001,title,1,negative_loading,8,準 7,0.0002035309082729769
+title_nlp_svd_001,title,1,negative_loading,9,/04,0.0002039412606000292
+title_nlp_svd_001,title,1,negative_loading,10,）八大,0.0002077453366754717
+title_nlp_svd_001,title,1,negative_loading,11,）八大公,0.0002077453366754717
+title_nlp_svd_001,title,1,negative_loading,12,）八,0.0002077453366754717
+title_nlp_svd_002,title,2,positive_loading,1,請益,0.31938986382260304
+title_nlp_svd_002,title,2,positive_loading,2,請益 ,0.18879268975381494
+title_nlp_svd_002,title,2,positive_loading,3,益 ,0.18806236569373724
+title_nlp_svd_002,title,2,positive_loading,4,請益],0.18799057568945352
+title_nlp_svd_002,title,2,positive_loading,5,益],0.18799057568945352
+title_nlp_svd_002,title,2,positive_loading,6,[請益,0.18794828982506637
+title_nlp_svd_002,title,2,positive_loading,7, [請,0.18794828982506637
+title_nlp_svd_002,title,2,positive_loading,8,[請益],0.18794828982506637
+title_nlp_svd_002,title,2,positive_loading,9,[請,0.18794828982506637
+title_nlp_svd_002,title,2,positive_loading,10, [請益,0.18794828982506637
+title_nlp_svd_002,title,2,positive_loading,11,請益] ,0.1871526027838631
+title_nlp_svd_002,title,2,positive_loading,12,益] ,0.1871526027838631
+title_nlp_svd_002,title,2,negative_loading,1,新聞,-0.21712603988071405
+title_nlp_svd_002,title,2,negative_loading,2,新聞 [,-0.13220197138096737
+title_nlp_svd_002,title,2,negative_loading,3,聞 [新,-0.13220197138096737
+title_nlp_svd_002,title,2,negative_loading,4,聞 [,-0.13220197138096737
+title_nlp_svd_002,title,2,negative_loading,5,[新,-0.12811113494504486
+title_nlp_svd_002,title,2,negative_loading,6,[新聞,-0.12811113494504486
+title_nlp_svd_002,title,2,negative_loading,7,[新聞],-0.12811113494504486
+title_nlp_svd_002,title,2,negative_loading,8,新聞],-0.12811032567465766
+title_nlp_svd_002,title,2,negative_loading,9,聞],-0.12811032567465766
+title_nlp_svd_002,title,2,negative_loading,10, [新,-0.12809700297434046
+title_nlp_svd_002,title,2,negative_loading,11, [新聞,-0.12809700297434046
+title_nlp_svd_002,title,2,negative_loading,12,聞 ,-0.12800469228044506
+title_nlp_svd_004,title,4,positive_loading,1,心得,0.3280751463788197
+title_nlp_svd_004,title,4,positive_loading,2,心得 ,0.19414360601749353
+title_nlp_svd_004,title,4,positive_loading,3,得 ,0.19298647313715625
+title_nlp_svd_004,title,4,positive_loading,4,[心,0.19080783082686045
+title_nlp_svd_004,title,4,positive_loading,5,心得],0.19080783082686045
+title_nlp_svd_004,title,4,positive_loading,6,得],0.19080783082686045
+title_nlp_svd_004,title,4,positive_loading,7,[心得],0.19080783082686045
+title_nlp_svd_004,title,4,positive_loading,8,[心得,0.19080783082686045
+title_nlp_svd_004,title,4,positive_loading,9, [心得,0.19080783082686045
+title_nlp_svd_004,title,4,positive_loading,10, [心,0.19080783082686045
+title_nlp_svd_004,title,4,positive_loading,11,心得] ,0.18922097202240246
+title_nlp_svd_004,title,4,positive_loading,12,得] ,0.18922097202240246
+title_nlp_svd_004,title,4,negative_loading,1,情報,-0.14800167687462457
+title_nlp_svd_004,title,4,negative_loading,2,請益,-0.09313269693669454
+title_nlp_svd_004,title,4,negative_loading,3,[情報],-0.0874358199746128
+title_nlp_svd_004,title,4,negative_loading,4,[情,-0.0874358199746128
+title_nlp_svd_004,title,4,negative_loading,5,情報],-0.0874358199746128
+title_nlp_svd_004,title,4,negative_loading,6, [情報,-0.0874358199746128
+title_nlp_svd_004,title,4,negative_loading,7, [情,-0.0874358199746128
+title_nlp_svd_004,title,4,negative_loading,8,[情報,-0.0874358199746128
+title_nlp_svd_004,title,4,negative_loading,9,報],-0.0874358199746128
+title_nlp_svd_004,title,4,negative_loading,10,情報 ,-0.08736172425602344
+title_nlp_svd_004,title,4,negative_loading,11,情報] ,-0.08718802897462945
+title_nlp_svd_004,title,4,negative_loading,12,報] ,-0.08718802897462945
+title_nlp_svd_005,title,5,positive_loading,1,標的,0.34608188055980443
+title_nlp_svd_005,title,5,positive_loading,2,[標的],0.2047728229586202
+title_nlp_svd_005,title,5,positive_loading,3,[標,0.2047728229586202
+title_nlp_svd_005,title,5,positive_loading,4,[標的,0.2047728229586202
+title_nlp_svd_005,title,5,positive_loading,5, [標的,0.2047728229586202
+title_nlp_svd_005,title,5,positive_loading,6, [標,0.2047728229586202
+title_nlp_svd_005,title,5,positive_loading,7,標的],0.2047728229586202
+title_nlp_svd_005,title,5,positive_loading,8,的],0.2047728229586202
+title_nlp_svd_005,title,5,positive_loading,9,標的 ,0.20416960011844054
+title_nlp_svd_005,title,5,positive_loading,10,標的] ,0.20286069666420864
+title_nlp_svd_005,title,5,positive_loading,11,的] ,0.20286069666420864
+title_nlp_svd_005,title,5,positive_loading,12,的 ,0.20195713385697447
+title_nlp_svd_005,title,5,negative_loading,1,心得,-0.12648379113474045
+title_nlp_svd_005,title,5,negative_loading,2,情報,-0.10172588357151054
+title_nlp_svd_005,title,5,negative_loading,3,心得 ,-0.07481074265484934
+title_nlp_svd_005,title,5,negative_loading,4,得 ,-0.0747246412440768
+title_nlp_svd_005,title,5,negative_loading,5,[心得],-0.07347752989169451
+title_nlp_svd_005,title,5,negative_loading,6,得],-0.07347752989169451
+title_nlp_svd_005,title,5,negative_loading,7,[心得,-0.07347752989169451
+title_nlp_svd_005,title,5,negative_loading,8,[心,-0.07347752989169451
+title_nlp_svd_005,title,5,negative_loading,9, [心,-0.07347752989169451
+title_nlp_svd_005,title,5,negative_loading,10, [心得,-0.07347752989169451
+title_nlp_svd_005,title,5,negative_loading,11,心得],-0.07347752989169451
+title_nlp_svd_005,title,5,negative_loading,12,得] ,-0.07270586469101464
+title_nlp_svd_006,title,6,positive_loading,1, 川普,0.20366755608290305
+title_nlp_svd_006,title,6,positive_loading,2, 川,0.20299797028303043
+title_nlp_svd_006,title,6,positive_loading,3,川普,0.1955241277482512
+title_nlp_svd_006,title,6,positive_loading,4,: ,0.15346210620360948
+title_nlp_svd_006,title,6,positive_loading,5,e:,0.15019623752827746
+title_nlp_svd_006,title,6,positive_loading,6, re:,0.15019623752827746
+title_nlp_svd_006,title,6,positive_loading,7,re:,0.15019623752827746
+title_nlp_svd_006,title,6,positive_loading,8,e: ,0.15018316052210717
+title_nlp_svd_006,title,6,positive_loading,9,re: ,0.15018316052210717
+title_nlp_svd_006,title,6,positive_loading,10, re,0.15011291216022615
+title_nlp_svd_006,title,6,positive_loading,11,e: [,0.15001051438135649
+title_nlp_svd_006,title,6,positive_loading,12, r,0.14956126393247116
+title_nlp_svd_006,title,6,negative_loading,1,新聞 [,-0.1458975022796996
+title_nlp_svd_006,title,6,negative_loading,2,聞 [,-0.1458975022796996
+title_nlp_svd_006,title,6,negative_loading,3,聞 [新,-0.1458975022796996
+title_nlp_svd_006,title,6,negative_loading,4,心得,-0.14324197681274062
+title_nlp_svd_006,title,6,negative_loading,5, 台,-0.1192154868287641
+title_nlp_svd_006,title,6,negative_loading,6,請益 [,-0.11283813327362956
+title_nlp_svd_006,title,6,negative_loading,7,益 [,-0.11283813327362956
+title_nlp_svd_006,title,6,negative_loading,8,益 [請,-0.11283813327362956
+title_nlp_svd_006,title,6,negative_loading,9,台積,-0.09807406866982767
+title_nlp_svd_006,title,6,negative_loading,10,積電,-0.09383465465975956
+title_nlp_svd_006,title,6,negative_loading,11,台積電,-0.09202319925111103
+title_nlp_svd_006,title,6,negative_loading,12,請益,-0.08548537702000077
+title_nlp_svd_012,title,12,positive_loading,1,創作,0.41725504112032086
+title_nlp_svd_012,title,12,positive_loading,2,[創,0.24567008513137867
+title_nlp_svd_012,title,12,positive_loading,3, [創,0.24567008513137867
+title_nlp_svd_012,title,12,positive_loading,4, [創作,0.24567008513137867
+title_nlp_svd_012,title,12,positive_loading,5,[創作,0.24567008513137867
+title_nlp_svd_012,title,12,positive_loading,6,創作],0.24103580173562014
+title_nlp_svd_012,title,12,positive_loading,7,作],0.24103580173562014
+title_nlp_svd_012,title,12,positive_loading,8,創作 ,0.24095001635269397
+title_nlp_svd_012,title,12,positive_loading,9,[創作],0.240357457584917
+title_nlp_svd_012,title,12,positive_loading,10,作 [創,0.23735168471235785
+title_nlp_svd_012,title,12,positive_loading,11,作 [,0.23735168471235785
+title_nlp_svd_012,title,12,positive_loading,12,創作 [,0.23735168471235785
+title_nlp_svd_012,title,12,negative_loading,1,23,-0.031001524793576662
+title_nlp_svd_012,title,12,negative_loading,2, 23,-0.026205696675925396
+title_nlp_svd_012,title,12,negative_loading,3, 2,-0.02145244230782041
+title_nlp_svd_012,title,12,negative_loading,4,232,-0.017673956470183497
+title_nlp_svd_012,title,12,negative_loading,5, 232,-0.01744546859080594
+title_nlp_svd_012,title,12,negative_loading,6,00,-0.016529723885276574
+title_nlp_svd_012,title,12,negative_loading,7,中環,-0.016298195914445666
+title_nlp_svd_012,title,12,negative_loading,8,2323,-0.016257739090200906
+title_nlp_svd_012,title,12,negative_loading,9,323,-0.01624257050169804
+title_nlp_svd_012,title,12,negative_loading,10, 中環,-0.016123140901589866
+title_nlp_svd_012,title,12,negative_loading,11,23 中,-0.01609601781585642
+title_nlp_svd_012,title,12,negative_loading,12,3 中環,-0.016080195197569064
+title_nlp_svd_014,title,14,positive_loading,1,23,0.17359157273287126
+title_nlp_svd_014,title,14,positive_loading,2, 23,0.1401386108651237
+title_nlp_svd_014,title,14,positive_loading,3, 中,0.13815209796584707
+title_nlp_svd_014,title,14,positive_loading,4,232,0.11523223010825888
+title_nlp_svd_014,title,14,positive_loading,5, 232,0.11317873054842585
+title_nlp_svd_014,title,14,positive_loading,6,中環,0.10776885863340424
+title_nlp_svd_014,title,14,positive_loading,7,2323,0.10738497623412531
+title_nlp_svd_014,title,14,positive_loading,8,323,0.10734068445671266
+title_nlp_svd_014,title,14,positive_loading,9, 中環,0.1068602312769996
+title_nlp_svd_014,title,14,positive_loading,10,23 中,0.10648570399149518
+title_nlp_svd_014,title,14,positive_loading,11,3 中,0.10644594528234166
+title_nlp_svd_014,title,14,positive_loading,12,3 中環,0.10641989510632793
+title_nlp_svd_014,title,14,negative_loading,1,股票,-0.10515807188535502
+title_nlp_svd_014,title,14,negative_loading,2,市櫃股,-0.10483657523726618
+title_nlp_svd_014,title,14,negative_loading,3,上市櫃股,-0.10483657523726618
+title_nlp_svd_014,title,14,negative_loading,4,櫃股,-0.10478937267396103
+title_nlp_svd_014,title,14,negative_loading,5,票週,-0.10470437132054086
+title_nlp_svd_014,title,14,negative_loading,6,票週轉,-0.10470437132054086
+title_nlp_svd_014,title,14,negative_loading,7,率排行,-0.10470437132054086
+title_nlp_svd_014,title,14,negative_loading,8,市櫃股票,-0.10470437132054086
+title_nlp_svd_014,title,14,negative_loading,9,轉率排,-0.10470437132054086
+title_nlp_svd_014,title,14,negative_loading,10,週轉率排,-0.10470437132054086
+title_nlp_svd_014,title,14,negative_loading,11,轉率,-0.10470437132054086
+title_nlp_svd_014,title,14,negative_loading,12,週轉,-0.10470437132054086
+title_nlp_svd_015,title,15,positive_loading,1, 美,0.3341258710492139
+title_nlp_svd_015,title,15,positive_loading,2,美國,0.25509708103302964
+title_nlp_svd_015,title,15,positive_loading,3, 快,0.25099237161846594
+title_nlp_svd_015,title,15,positive_loading,4,快訊,0.2449174567683728
+title_nlp_svd_015,title,15,positive_loading,5, 快訊,0.2448003956521717
+title_nlp_svd_015,title,15,positive_loading,6,快訊／,0.23707332158404099
+title_nlp_svd_015,title,15,positive_loading,7,訊／,0.23707332158404099
+title_nlp_svd_015,title,15,positive_loading,8, 快訊／,0.23687605167164527
+title_nlp_svd_015,title,15,positive_loading,9, 美國,0.2348185868986967
+title_nlp_svd_015,title,15,positive_loading,10,] 美,0.1837829724180422
+title_nlp_svd_015,title,15,positive_loading,11,] 快,0.1483112899696744
+title_nlp_svd_015,title,15,positive_loading,12,聞] 快,0.14826957707452573
+title_nlp_svd_015,title,15,negative_loading,1,: [請,-0.06519057229546799
+title_nlp_svd_015,title,15,negative_loading,2,請益 r,-0.06457693246614768
+title_nlp_svd_015,title,15,negative_loading,3,益 r,-0.06457693246614768
+title_nlp_svd_015,title,15,negative_loading,4,益 re,-0.06457693246614768
+title_nlp_svd_015,title,15,negative_loading,5, 中,-0.05642085609073806
+title_nlp_svd_015,title,15,negative_loading,6,什麼,-0.04642311965738364
+title_nlp_svd_015,title,15,negative_loading,7, 川,-0.046413105701114406
+title_nlp_svd_015,title,15,negative_loading,8, 川普,-0.046002233280040224
+title_nlp_svd_015,title,15,negative_loading,9, 台股,-0.04276265239655201
+title_nlp_svd_015,title,15,negative_loading,10,台股,-0.04210712113715143
+title_nlp_svd_015,title,15,negative_loading,11, 台,-0.04198029037466407
+title_nlp_svd_015,title,15,negative_loading,12,營收,-0.04171642056866191
+title_nlp_svd_019,title,19,positive_loading,1,關稅,0.40522263701365174
+title_nlp_svd_019,title,19,positive_loading,2, 關,0.1620532925967821
+title_nlp_svd_019,title,19,positive_loading,3, 關稅,0.15153631711832596
+title_nlp_svd_019,title,19,positive_loading,4,普關稅,0.12359624631558645
+title_nlp_svd_019,title,19,positive_loading,5,普關,0.12357625239198378
+title_nlp_svd_019,title,19,positive_loading,6,川普關稅,0.12311147088083874
+title_nlp_svd_019,title,19,positive_loading,7,川普關,0.12309124910804309
+title_nlp_svd_019,title,19,positive_loading,8,台灣,0.11362331852609271
+title_nlp_svd_019,title,19,positive_loading,9, 2,0.0923212726592647
+title_nlp_svd_019,title,19,positive_loading,10,談判,0.08870807459949259
+title_nlp_svd_019,title,19,positive_loading,11,] 關,0.08749985429362858
+title_nlp_svd_019,title,19,positive_loading,12,] 關稅,0.08142332461190938
+title_nlp_svd_019,title,19,negative_loading,1,普：,-0.09153594908298404
+title_nlp_svd_019,title,19,negative_loading,2,川普：,-0.0915027055143651
+title_nlp_svd_019,title,19,negative_loading,3, 川普：,-0.09033753954953697
+title_nlp_svd_019,title,19,negative_loading,4,ai,-0.0815240980686225
+title_nlp_svd_019,title,19,negative_loading,5,違約,-0.07984563613387188
+title_nlp_svd_019,title,19,negative_loading,6,情報,-0.07839598609478692
+title_nlp_svd_019,title,19,negative_loading,7,et,-0.07560757583594696
+title_nlp_svd_019,title,19,negative_loading,8,違約交,-0.07285781044015664
+title_nlp_svd_019,title,19,negative_loading,9,約交,-0.07285781044015664
+title_nlp_svd_019,title,19,negative_loading,10,交割,-0.07257146431215747
+title_nlp_svd_019,title,19,negative_loading,11,違約交割,-0.07241800022217908
+title_nlp_svd_019,title,19,negative_loading,12,約交割,-0.07241800022217908
+content_nlp_svd_001,content,1,positive_loading,1,。 ,0.09079058106905885
+content_nlp_svd_001,content,1,positive_loading,2,: ,0.07385089793145747
+content_nlp_svd_001,content,1,positive_loading,3, : ,0.07299784209085948
+content_nlp_svd_001,content,1,positive_loading,4, :,0.07299036654896386
+content_nlp_svd_001,content,1,positive_loading,5,： ,0.07290309698154929
+content_nlp_svd_001,content,1,positive_loading,6,美國,0.07138653184479622
+content_nlp_svd_001,content,1,positive_loading,7,20,0.0680916403907533
+content_nlp_svd_001,content,1,positive_loading,8,--,0.0637096127034828
+content_nlp_svd_001,content,1,positive_loading,9,00,0.06246722201993765
+content_nlp_svd_001,content,1,positive_loading,10,原文,0.06173337539427495
+content_nlp_svd_001,content,1,positive_loading,11,---,0.059875832229948064
+content_nlp_svd_001,content,1,positive_loading,12,關稅,0.059004417609316136
+content_nlp_svd_001,content,1,negative_loading,1,＝＝＝＝,0.0004824968494756398
+content_nlp_svd_001,content,1,negative_loading,2,＝＝＝,0.0005093841593935853
+content_nlp_svd_001,content,1,negative_loading,3,＝＝,0.0006124568132381962
+content_nlp_svd_001,content,1,negative_loading,4,^^^^,0.0009023264336827346
+content_nlp_svd_001,content,1,negative_loading,5,^^^,0.0009274849908873727
+content_nlp_svd_001,content,1,negative_loading,6,────,0.0009625279927581681
+content_nlp_svd_001,content,1,negative_loading,7,核決,0.001054228568030411
+content_nlp_svd_001,content,1,negative_loading,8,利(百萬,0.0010763768975338328
+content_nlp_svd_001,content,1,negative_loading,9,利(百,0.0010763768975338328
+content_nlp_svd_001,content,1,negative_loading,10,淨利(百,0.0010763768975338328
+content_nlp_svd_001,content,1,negative_loading,11,____,0.0011050785788066534
+content_nlp_svd_001,content,1,negative_loading,12,元): ,0.0011119192215120431
+content_nlp_svd_002,content,2,positive_loading,1,114,0.071481654917214
+content_nlp_svd_002,content,2,positive_loading,2,mops,0.07075946906083937
+content_nlp_svd_002,content,2,positive_loading,3,mop,0.0706432457939892
+content_nlp_svd_002,content,2,positive_loading,4,ops,0.07030199584466042
+content_nlp_svd_002,content,2,positive_loading,5,/mop,0.07004124070100237
+content_nlp_svd_002,content,2,positive_loading,6,累計,0.06373935331238956
+content_nlp_svd_002,content,2,positive_loading,7,11,0.06353509557691146
+content_nlp_svd_002,content,2,positive_loading,8,14,0.06130271183491391
+content_nlp_svd_002,content,2,positive_loading,9,/mo,0.06038512798725597
+content_nlp_svd_002,content,2,positive_loading,10,元),0.05955473380585424
+content_nlp_svd_002,content,2,positive_loading,11,):,0.058417030421279686
+content_nlp_svd_002,content,2,positive_loading,12,仟元,0.055520869719298774
+content_nlp_svd_002,content,2,negative_loading,1,美國,-0.04952351257276278
+content_nlp_svd_002,content,2,negative_loading,2,關稅,-0.0428906411296018
+content_nlp_svd_002,content,2,negative_loading,3,川普,-0.041535539013693445
+content_nlp_svd_002,content,2,negative_loading,4, : ,-0.03905497445207946
+content_nlp_svd_002,content,2,negative_loading,5, :,-0.038826994633276164
+content_nlp_svd_002,content,2,negative_loading,6,原文,-0.03254005024815482
+content_nlp_svd_002,content,2,negative_loading,7,。 ,-0.030288037729356256
+content_nlp_svd_002,content,2,negative_loading,8,中國,-0.02759962563840323
+content_nlp_svd_002,content,2,negative_loading,9, 原文,-0.027125445250675697
+content_nlp_svd_002,content,2,negative_loading,10, 原,-0.025905368435824576
+content_nlp_svd_002,content,2,negative_loading,11,台灣,-0.02560728585545499
+content_nlp_svd_002,content,2,negative_loading,12,可能,-0.025216609080762866
+content_nlp_svd_003,content,3,positive_loading,1, : ,0.09887115183508992
+content_nlp_svd_003,content,3,positive_loading,2, :,0.09869258444175669
+content_nlp_svd_003,content,3,positive_loading,3,ur.c,0.09579313513696157
+content_nlp_svd_003,content,3,positive_loading,4,ur.,0.09577421382103826
+content_nlp_svd_003,content,3,positive_loading,5,gur.,0.09576484014750539
+content_nlp_svd_003,content,3,positive_loading,6,imgu,0.09572952920407855
+content_nlp_svd_003,content,3,positive_loading,7,mgu,0.09572949055792447
+content_nlp_svd_003,content,3,positive_loading,8,mgur,0.09572155126685682
+content_nlp_svd_003,content,3,positive_loading,9,r.co,0.09563263610084079
+content_nlp_svd_003,content,3,positive_loading,10,r.,0.09562850330351755
+content_nlp_svd_003,content,3,positive_loading,11,r.c,0.09560366011625537
+content_nlp_svd_003,content,3,positive_loading,12,gur,0.09524488796843303
+content_nlp_svd_003,content,3,negative_loading,1,原文,-0.07736582329609779
+content_nlp_svd_003,content,3,negative_loading,2, 原文,-0.06491562404238961
+content_nlp_svd_003,content,3,negative_loading,3,。 ,-0.0619360183084674
+content_nlp_svd_003,content,3,negative_loading,4, 原,-0.058788977316093775
+content_nlp_svd_003,content,3,negative_loading,5,記者,-0.04583273122252115
+content_nlp_svd_003,content,3,negative_loading,6,示，,-0.0450806667711253
+content_nlp_svd_003,content,3,negative_loading,7,表示,-0.044599011281185146
+content_nlp_svd_003,content,3,negative_loading,8,025,-0.04386840393732171
+content_nlp_svd_003,content,3,negative_loading,9,2025,-0.04385132230560115
+content_nlp_svd_003,content,3,negative_loading,10,： ,-0.04293551952400911
+content_nlp_svd_003,content,3,negative_loading,11,表示，,-0.041958936128174425
+content_nlp_svd_003,content,3,negative_loading,12,02,-0.041720378582878304
+content_nlp_svd_004,content,4,positive_loading,1,---,0.16433023873315625
+content_nlp_svd_004,content,4,positive_loading,2,----,0.13870455373778193
+content_nlp_svd_004,content,4,positive_loading,3,t ,0.12120837991358824
+content_nlp_svd_004,content,4,positive_loading,4,on,0.0902920248020328
+content_nlp_svd_004,content,4,positive_loading,5, fro,0.08504347688920642
+content_nlp_svd_004,content,4,positive_loading,6,rom ,0.08502689225152167
+content_nlp_svd_004,content,4,positive_loading,7,t fr,0.08484339265683497
+content_nlp_svd_004,content,4,positive_loading,8, on ,0.08474942822864291
+content_nlp_svd_004,content,4,positive_loading,9,nt f,0.08472247304803733
+content_nlp_svd_004,content,4,positive_loading,10, on,0.08461350841201892
+content_nlp_svd_004,content,4,positive_loading,11, fr,0.0845244806237606
+content_nlp_svd_004,content,4,positive_loading,12,ent ,0.08444384122962352
+content_nlp_svd_004,content,4,negative_loading,1,ur.,-0.08694786087335246
+content_nlp_svd_004,content,4,negative_loading,2,ur.c,-0.08694266020590992
+content_nlp_svd_004,content,4,negative_loading,3,gur.,-0.08693981657503672
+content_nlp_svd_004,content,4,negative_loading,4,mgu,-0.08692103351257888
+content_nlp_svd_004,content,4,negative_loading,5,imgu,-0.08691251404896322
+content_nlp_svd_004,content,4,negative_loading,6,mgur,-0.08690018148769409
+content_nlp_svd_004,content,4,negative_loading,7,r.co,-0.08677536542416611
+content_nlp_svd_004,content,4,negative_loading,8,r.c,-0.08675461300958516
+content_nlp_svd_004,content,4,negative_loading,9,img,-0.08652709387686254
+content_nlp_svd_004,content,4,negative_loading,10,gur,-0.0864074465957276
+content_nlp_svd_004,content,4,negative_loading,11,/i.i,-0.08558447592206309
+content_nlp_svd_004,content,4,negative_loading,12,i.i,-0.08558447592206309
+content_nlp_svd_005,content,5,positive_loading,1,: ,0.07182999148352978
+content_nlp_svd_005,content,5,positive_loading,2, : ,0.0696390671658727
+content_nlp_svd_005,content,5,positive_loading,3, :,0.06959779885182873
+content_nlp_svd_005,content,5,positive_loading,4,):,0.04257372315231724
+content_nlp_svd_005,content,5,positive_loading,5,關稅,0.04234897558518405
+content_nlp_svd_005,content,5,positive_loading,6,元):,0.04188452206501273
+content_nlp_svd_005,content,5,positive_loading,7,仟元):,0.039357168297536466
+content_nlp_svd_005,content,5,positive_loading,8,就是,0.03888880191151593
+content_nlp_svd_005,content,5,positive_loading,9,美國,0.0387200801400634
+content_nlp_svd_005,content,5,positive_loading,10,本期,0.03652329316076396
+content_nlp_svd_005,content,5,positive_loading,11,累計至本,0.0363030373682209
+content_nlp_svd_005,content,5,positive_loading,12,至本期,0.0363030373682209
+content_nlp_svd_005,content,5,negative_loading,1, +,-0.0649513595931785
+content_nlp_svd_005,content,5,negative_loading,2,th,-0.057272041593772506
+content_nlp_svd_005,content,5,negative_loading,3, th,-0.055339252430805216
+content_nlp_svd_005,content,5,negative_loading,4, t,-0.055193534453302426
+content_nlp_svd_005,content,5,negative_loading,5,ve,-0.051619066042432375
+content_nlp_svd_005,content,5,negative_loading,6,he,-0.0508341149597652
+content_nlp_svd_005,content,5,negative_loading,7,in,-0.050395230424959185
+content_nlp_svd_005,content,5,negative_loading,8,s ,-0.04885769981311136
+content_nlp_svd_005,content,5,negative_loading,9,0 +,-0.048666188130546725
+content_nlp_svd_005,content,5,negative_loading,10,ing,-0.0478914812973397
+content_nlp_svd_005,content,5,negative_loading,11,an,-0.04684096032126433
+content_nlp_svd_005,content,5,negative_loading,12, w,-0.04663376579757589
+content_nlp_svd_012,content,12,positive_loading,1,===,0.18035109470029526
+content_nlp_svd_012,content,12,positive_loading,2,====,0.17965696208882737
+content_nlp_svd_012,content,12,positive_loading,3,==,0.17435464019406513
+content_nlp_svd_012,content,12,positive_loading,4, 張 ,0.11755295232404096
+content_nlp_svd_012,content,12,positive_loading,5,資增 ,0.09912041305868514
+content_nlp_svd_012,content,12,positive_loading,6, 資增 ,0.09902231137991409
+content_nlp_svd_012,content,12,positive_loading,7, 資增,0.09902231137991409
+content_nlp_svd_012,content,12,positive_loading,8,券增 ,0.09834918338755809
+content_nlp_svd_012,content,12,positive_loading,9, 券增,0.09834918338755809
+content_nlp_svd_012,content,12,positive_loading,10, 券增 ,0.09834918338755809
+content_nlp_svd_012,content,12,positive_loading,11,券增,0.09814027051720164
+content_nlp_svd_012,content,12,positive_loading,12,資增,0.09587787199813215
+content_nlp_svd_012,content,12,negative_loading,1, +,-0.048000659287242904
+content_nlp_svd_012,content,12,negative_loading,2, 增減,-0.04433132829470376
+content_nlp_svd_012,content,12,negative_loading,3, 增,-0.04023765160633082
+content_nlp_svd_012,content,12,negative_loading,4,0 +,-0.03917610282322547
+content_nlp_svd_012,content,12,negative_loading,5,增減,-0.03895845189621339
+content_nlp_svd_012,content,12,negative_loading,6,增減百分,-0.03316139276193734
+content_nlp_svd_012,content,12,negative_loading,7,減百分比,-0.03316139276193734
+content_nlp_svd_012,content,12,negative_loading,8,增減百,-0.03316139276193734
+content_nlp_svd_012,content,12,negative_loading,9,減百分,-0.033152855682106484
+content_nlp_svd_012,content,12,negative_loading,10,減百,-0.033140501395959
+content_nlp_svd_012,content,12,negative_loading,11, 增減百,-0.03310246871724119
+content_nlp_svd_012,content,12,negative_loading,12,增減金額,-0.03294069482608409
+content_nlp_svd_013,content,13,positive_loading,1,關稅,0.14966800194854885
+content_nlp_svd_013,content,13,positive_loading,2,川普,0.1360382129558822
+content_nlp_svd_013,content,13,positive_loading,3,美國,0.122755212070653
+content_nlp_svd_013,content,13,positive_loading,4,貿易,0.09472801696275211
+content_nlp_svd_013,content,13,positive_loading,5, 川,0.07839189075449586
+content_nlp_svd_013,content,13,positive_loading,6,談判,0.07815720247294795
+content_nlp_svd_013,content,13,positive_loading,7, 川普,0.07788920077396946
+content_nlp_svd_013,content,13,positive_loading,8,稅，,0.07534232540432731
+content_nlp_svd_013,content,13,positive_loading,9,關稅，,0.07328566589307611
+content_nlp_svd_013,content,13,positive_loading,10,國家,0.07044904224517963
+content_nlp_svd_013,content,13,positive_loading,11,總統,0.06878316564040562
+content_nlp_svd_013,content,13,positive_loading,12,的關稅,0.06273564413243912
+content_nlp_svd_013,content,13,negative_loading,1,ai,-0.05937293436225115
+content_nlp_svd_013,content,13,negative_loading,2,元，,-0.058190436213922996
+content_nlp_svd_013,content,13,negative_loading,3,億元,-0.05811917612506816
+content_nlp_svd_013,content,13,negative_loading,4, : ,-0.05537437412247161
+content_nlp_svd_013,content,13,negative_loading,5, :,-0.05536314473922312
+content_nlp_svd_013,content,13,negative_loading,6,公司,-0.04677085405667556
+content_nlp_svd_013,content,13,negative_loading,7,億元，,-0.04427620757904246
+content_nlp_svd_013,content,13,negative_loading,8,eps,-0.04296472206654756
+content_nlp_svd_013,content,13,negative_loading,9,: ,-0.042480292071626485
+content_nlp_svd_013,content,13,negative_loading,10,tf,-0.03860001997185852
+content_nlp_svd_013,content,13,negative_loading,11,股價,-0.03818313382927601
+content_nlp_svd_013,content,13,negative_loading,12,etf,-0.03802998282964299
+content_nlp_svd_015,content,15,positive_loading,1, : ,0.3349651611004971
+content_nlp_svd_015,content,15,positive_loading,2, :,0.3341325128998967
+content_nlp_svd_015,content,15,positive_loading,3,: ,0.2825468785384093
+content_nlp_svd_015,content,15,positive_loading,4,: :,0.1724205739511836
+content_nlp_svd_015,content,15,positive_loading,5,: : ,0.17240226585328677
+content_nlp_svd_015,content,15,positive_loading,6, : :,0.17160854672549525
+content_nlp_svd_015,content,15,positive_loading,7,。 : ,0.12207976436326269
+content_nlp_svd_015,content,15,positive_loading,8,。 :,0.12201836048614942
+content_nlp_svd_015,content,15,positive_loading,9,： : ,0.11360830413373678
+content_nlp_svd_015,content,15,positive_loading,10,： :,0.11360830413373678
+content_nlp_svd_015,content,15,positive_loading,11,: 原,0.079091745332183
+content_nlp_svd_015,content,15,positive_loading,12,: 原文,0.07738278951474019
+content_nlp_svd_015,content,15,negative_loading,1,--,-0.04902504714975876
+content_nlp_svd_015,content,15,negative_loading,2, --,-0.04658722942763945
+content_nlp_svd_015,content,15,negative_loading,3, 但,-0.04517680972227514
+content_nlp_svd_015,content,15,negative_loading,4,？ ,-0.04509540185417596
+content_nlp_svd_015,content,15,negative_loading,5, -,-0.04492134589506532
+content_nlp_svd_015,content,15,negative_loading,6,可以,-0.040259194426582726
+content_nlp_svd_015,content,15,negative_loading,7,不是,-0.03985208703330183
+content_nlp_svd_015,content,15,negative_loading,8,就是,-0.03838105950569333
+content_nlp_svd_015,content,15,negative_loading,9, 我,-0.03760304698428709
+content_nlp_svd_015,content,15,negative_loading,10,還是,-0.03549556648179852
+content_nlp_svd_015,content,15,negative_loading,11,所以,-0.0350787501841941
+content_nlp_svd_015,content,15,negative_loading,12,現在,-0.03465967649557326
+content_nlp_svd_017,content,17,positive_loading,1,ww,0.15131453185143764
+content_nlp_svd_017,content,17,positive_loading,2,www.,0.09718805815668873
+content_nlp_svd_017,content,17,positive_loading,3,/www,0.09716954132923693
+content_nlp_svd_017,content,17,positive_loading,4,//ww,0.09715994312167901
+content_nlp_svd_017,content,17,positive_loading,5,ww.,0.09714174925896556
+content_nlp_svd_017,content,17,positive_loading,6,/ww,0.09709439697866586
+content_nlp_svd_017,content,17,positive_loading,7,//w,0.09698434206430216
+content_nlp_svd_017,content,17,positive_loading,8,://w,0.09694516970787284
+content_nlp_svd_017,content,17,positive_loading,9,www,0.09672581945267722
+content_nlp_svd_017,content,17,positive_loading,10,w.,0.09522484127559233
+content_nlp_svd_017,content,17,positive_loading,11,et,0.0857208920848213
+content_nlp_svd_017,content,17,positive_loading,12,/w,0.0772371465034735
+content_nlp_svd_017,content,17,negative_loading,1, : ,-0.06849474762299103
+content_nlp_svd_017,content,17,negative_loading,2, :,-0.0683367832201111
+content_nlp_svd_017,content,17,negative_loading,3,: ,-0.05840323653298824
+content_nlp_svd_017,content,17,negative_loading,4,晶片,-0.04770397330740594
+content_nlp_svd_017,content,17,negative_loading,5,積電,-0.04652622537979775
+content_nlp_svd_017,content,17,negative_loading,6,y/,-0.04647530889850749
+content_nlp_svd_017,content,17,negative_loading,7,台積電,-0.045756734414950276
+content_nlp_svd_017,content,17,negative_loading,8,台積,-0.04565336933845598
+content_nlp_svd_017,content,17,negative_loading,9,ai,-0.04459366819255938
+content_nlp_svd_017,content,17,negative_loading,10,/mo,-0.044194580549944885
+content_nlp_svd_017,content,17,negative_loading,11,: : ,-0.04247372023863754
+content_nlp_svd_017,content,17,negative_loading,12,: :,-0.04245114702613505
+content_nlp_svd_018,content,18,positive_loading,1,台積,0.1564493042245686
+content_nlp_svd_018,content,18,positive_loading,2,積電,0.15398939629689093
+content_nlp_svd_018,content,18,positive_loading,3,台積電,0.15178299655518254
+content_nlp_svd_018,content,18,positive_loading,4,晶片,0.10954150333417578
+content_nlp_svd_018,content,18,positive_loading,5, 台積,0.07620842027937891
+content_nlp_svd_018,content,18,positive_loading,6,ai,0.0738608606837177
+content_nlp_svd_018,content,18,positive_loading,7,技術,0.07339593836388425
+content_nlp_svd_018,content,18,positive_loading,8, 台積電,0.07220003467402333
+content_nlp_svd_018,content,18,positive_loading,9,製程,0.06598318089180195
+content_nlp_svd_018,content,18,positive_loading,10,半導,0.06361668856004557
+content_nlp_svd_018,content,18,positive_loading,11,導體,0.06360798654321334
+content_nlp_svd_018,content,18,positive_loading,12,輝達,0.06325782499703579
+content_nlp_svd_018,content,18,negative_loading,1,%，,-0.06617397662969705
+content_nlp_svd_018,content,18,negative_loading,2,利率,-0.06510633677727722
+content_nlp_svd_018,content,18,negative_loading,3,% ,-0.06313889617738333
+content_nlp_svd_018,content,18,negative_loading,4,etf,-0.06304298764206122
+content_nlp_svd_018,content,18,negative_loading,5,tf,-0.06175462944629461
+content_nlp_svd_018,content,18,negative_loading,6,5%,-0.05871119874117015
+content_nlp_svd_018,content,18,negative_loading,7,美債,-0.04927773158318678
+content_nlp_svd_018,content,18,negative_loading,8,元，,-0.04711310674954545
+content_nlp_svd_018,content,18,negative_loading,9,降息,-0.04694348295621081
+content_nlp_svd_018,content,18,negative_loading,10,0%,-0.046203759252219166
+content_nlp_svd_018,content,18,negative_loading,11,指數,-0.046203558017354956
+content_nlp_svd_018,content,18,negative_loading,12,et,-0.04536597023801666
+content_nlp_svd_021,content,21,positive_loading,1,台積,0.08103559573758211
+content_nlp_svd_021,content,21,positive_loading,2,台積電,0.07888430568412652
+content_nlp_svd_021,content,21,positive_loading,3,積電,0.07809336359344084
+content_nlp_svd_021,content,21,positive_loading,4,ttod,0.07400853613909451
+content_nlp_svd_021,content,21,positive_loading,5,etto,0.07377396370636513
+content_nlp_svd_021,content,21,positive_loading,6,tto,0.07320432908775608
+content_nlp_svd_021,content,21,positive_loading,7,oday,0.07314272793686807
+content_nlp_svd_021,content,21,positive_loading,8,toda,0.07312433357355409
+content_nlp_svd_021,content,21,positive_loading,9,tod,0.07296399399920049
+content_nlp_svd_021,content,21,positive_loading,10,oda,0.07283323523821711
+content_nlp_svd_021,content,21,positive_loading,11,day,0.07247489584366687
+content_nlp_svd_021,content,21,positive_loading,12,ett,0.07070042765026627
+content_nlp_svd_021,content,21,negative_loading,1,y/,-0.0695449130559493
+content_nlp_svd_021,content,21,negative_loading,2,/st,-0.06267930902009514
+content_nlp_svd_021,content,21,negative_loading,3,/sto,-0.06245766857643018
+content_nlp_svd_021,content,21,negative_loading,4,n.co,-0.06209124483407331
+content_nlp_svd_021,content,21,negative_loading,5,n.c,-0.06207162371622843
+content_nlp_svd_021,content,21,negative_loading,6,sto,-0.0605242377036325
+content_nlp_svd_021,content,21,negative_loading,7,/s,-0.05877571034069893
+content_nlp_svd_021,content,21,negative_loading,8,udn,-0.05662137977807647
+content_nlp_svd_021,content,21,negative_loading,9,n.,-0.05587994158520006
+content_nlp_svd_021,content,21,negative_loading,10,/mon,-0.055528604172507566
+content_nlp_svd_021,content,21,negative_loading,11,udn.,-0.05550956015599192
+content_nlp_svd_021,content,21,negative_loading,12,dn.c,-0.05548856196988548
+content_nlp_svd_022,content,22,positive_loading,1,台積,0.11143625673214969
+content_nlp_svd_022,content,22,positive_loading,2,積電,0.10764922957578593
+content_nlp_svd_022,content,22,positive_loading,3,台積電,0.10590631273356006
+content_nlp_svd_022,content,22,positive_loading,4,台灣,0.07875901637233203
+content_nlp_svd_022,content,22,positive_loading,5,半導,0.06898437903046482
+content_nlp_svd_022,content,22,positive_loading,6,導體,0.06881603901879131
+content_nlp_svd_022,content,22,positive_loading,7,半導體,0.06871971456860376
+content_nlp_svd_022,content,22,positive_loading,8, 台,0.06423732019108087
+content_nlp_svd_022,content,22,positive_loading,9,美國,0.05839973886390756
+content_nlp_svd_022,content,22,positive_loading,10,，台,0.05760129329073142
+content_nlp_svd_022,content,22,positive_loading,11,晶片,0.0569772729852193
+content_nlp_svd_022,content,22,positive_loading,12,營收,0.056556909821313645
+content_nlp_svd_022,content,22,negative_loading,1,原文,-0.064884847705247
+content_nlp_svd_022,content,22,negative_loading,2,.lt,-0.05728573246327773
+content_nlp_svd_022,content,22,negative_loading,3,ltn.,-0.05728573246327773
+content_nlp_svd_022,content,22,negative_loading,4,.ltn,-0.05728573246327773
+content_nlp_svd_022,content,22,negative_loading,5,ltn,-0.05717260411442989
+content_nlp_svd_022,content,22,negative_loading,6,tn.c,-0.05598550079747989
+content_nlp_svd_022,content,22,negative_loading,7,tn.,-0.05584743897075844
+content_nlp_svd_022,content,22,negative_loading,8, 原文,-0.05390666173419044
+content_nlp_svd_022,content,22,negative_loading,9, 原,-0.05202592881022416
+content_nlp_svd_022,content,22,negative_loading,10,gnew,-0.05156006310047874
+content_nlp_svd_022,content,22,negative_loading,11,ingn,-0.05150676741402375
+content_nlp_svd_022,content,22,negative_loading,12,/bre,-0.051504336889431096
+content_nlp_svd_024,content,24,positive_loading,1, 分,0.12401617888814306
+content_nlp_svd_024,content,24,positive_loading,2,正文： ,0.10489503017243727
+content_nlp_svd_024,content,24,positive_loading,3,機制： ,0.09397555511733212
+content_nlp_svd_024,content,24,positive_loading,4,制： ,0.09384432827202334
+content_nlp_svd_024,content,24,positive_loading,5,標的：,0.09292908848360218
+content_nlp_svd_024,content,24,positive_loading,6,分類：,0.09219784788296508
+content_nlp_svd_024,content,24,positive_loading,7,的：,0.09205374202804939
+content_nlp_svd_024,content,24,positive_loading,8,類：,0.09200984510423914
+content_nlp_svd_024,content,24,positive_loading,9,正文,0.0902962087280174
+content_nlp_svd_024,content,24,positive_loading,10, 分類：,0.09004024906862858
+content_nlp_svd_024,content,24,positive_loading,11,正文：,0.08996576667461073
+content_nlp_svd_024,content,24,positive_loading,12, 分類,0.0885458629312092
+content_nlp_svd_024,content,24,negative_loading,1, (,-0.0758181377309429
+content_nlp_svd_024,content,24,negative_loading,2,) ,-0.06518787776797202
+content_nlp_svd_024,content,24,negative_loading,3, : :,-0.05660356182193718
+content_nlp_svd_024,content,24,negative_loading,4,: : ,-0.05502949165767884
+content_nlp_svd_024,content,24,negative_loading,5,: :,-0.054770699081981906
+content_nlp_svd_024,content,24,negative_loading,6,) 分,-0.05333021975235348
+content_nlp_svd_024,content,24,negative_loading,7,非長期投,-0.050595783975678425
+content_nlp_svd_024,content,24,negative_loading,8,非長期,-0.050585355895892074
+content_nlp_svd_024,content,24,negative_loading,9,非長,-0.05053310319235077
+content_nlp_svd_024,content,24,negative_loading,10,制。討,-0.04957199987205643
+content_nlp_svd_024,content,24,negative_loading,11,機制。討,-0.04957199987205643
+content_nlp_svd_024,content,24,negative_loading,12,。討論、,-0.04957199987205643
+content_nlp_svd_026,content,26,positive_loading,1,..,0.11867534236053158
+content_nlp_svd_026,content,26,positive_loading,2,ww,0.09332963838624549
+content_nlp_svd_026,content,26,positive_loading,3,...,0.09095557635032811
+content_nlp_svd_026,content,26,positive_loading,4,.. ,0.06790509509726825
+content_nlp_svd_026,content,26,positive_loading,5,... ,0.0656840453883602
+content_nlp_svd_026,content,26,positive_loading,6,. ,0.0628009132077406
+content_nlp_svd_026,content,26,positive_loading,7,ww.c,0.06198206121506142
+content_nlp_svd_026,content,26,positive_loading,8,w.c,0.06194427934577408
+content_nlp_svd_026,content,26,positive_loading,9,w/n,0.059158966773971824
+content_nlp_svd_026,content,26,positive_loading,10,tw/n,0.059158966773971824
+content_nlp_svd_026,content,26,positive_loading,11,w/ne,0.058032437856713706
+content_nlp_svd_026,content,26,positive_loading,12,護照,0.057059110965289504
+content_nlp_svd_026,content,26,negative_loading,1,et,-0.10829745472893244
+content_nlp_svd_026,content,26,negative_loading,2,etf,-0.0810531876520378
+content_nlp_svd_026,content,26,negative_loading,3,tf,-0.07921909918922572
+content_nlp_svd_026,content,26,negative_loading,4,美元,-0.07664558367908907
+content_nlp_svd_026,content,26,negative_loading,5,投資,-0.07576601724662176
+content_nlp_svd_026,content,26,negative_loading,6,00,-0.055021754388077396
+content_nlp_svd_026,content,26,negative_loading,7,億美,-0.053505789470865296
+content_nlp_svd_026,content,26,negative_loading,8,台積電,-0.05334068171411357
+content_nlp_svd_026,content,26,negative_loading,9,台積,-0.05319485390589582
+content_nlp_svd_026,content,26,negative_loading,10,積電,-0.053104203333182706
+content_nlp_svd_026,content,26,negative_loading,11,億美元,-0.052457473187567605
+content_nlp_svd_026,content,26,negative_loading,12,t/,-0.05241219732700689
+content_nlp_svd_029,content,29,positive_loading,1,..,0.14244990290975548
+content_nlp_svd_029,content,29,positive_loading,2,...,0.10913905286926325
+content_nlp_svd_029,content,29,positive_loading,3,.. ,0.0824545325219752
+content_nlp_svd_029,content,29,positive_loading,4,... ,0.07886874500409773
+content_nlp_svd_029,content,29,positive_loading,5,護照,0.0666566240161705
+content_nlp_svd_029,content,29,positive_loading,6,老頭,0.0661200033861086
+content_nlp_svd_029,content,29,positive_loading,7,法國,0.06146631864426994
+content_nlp_svd_029,content,29,positive_loading,8,海關,0.06020410699121815
+content_nlp_svd_029,content,29,positive_loading,9,女海,0.05934184575302909
+content_nlp_svd_029,content,29,positive_loading,10,女海關,0.05934184575302909
+content_nlp_svd_029,content,29,positive_loading,11,來過,0.058199885981790274
+content_nlp_svd_029,content,29,positive_loading,12,國老,0.05742111188456371
+content_nlp_svd_029,content,29,negative_loading,1,ee,-0.07890138666587333
+content_nlp_svd_029,content,29,negative_loading,2,etf,-0.07576892603380185
+content_nlp_svd_029,content,29,negative_loading,3,tf,-0.07336661298172398
+content_nlp_svd_029,content,29,negative_loading,4,台積,-0.056351622158387966
+content_nlp_svd_029,content,29,negative_loading,5,台積電,-0.05521943699562827
+content_nlp_svd_029,content,29,negative_loading,6,積電,-0.05467323228382621
+content_nlp_svd_029,content,29,negative_loading,7,台股,-0.051575047578661506
+content_nlp_svd_029,content,29,negative_loading,8,ww.c,-0.050530570867394486
+content_nlp_svd_029,content,29,negative_loading,9,w.c,-0.05052163194582533
+content_nlp_svd_029,content,29,negative_loading,10,00,-0.05046183067524492
+content_nlp_svd_029,content,29,negative_loading,11,ww,-0.047974738064737885
+content_nlp_svd_029,content,29,negative_loading,12,tw/n,-0.04775808894475766
+content_nlp_svd_032,content,32,positive_loading,1,etf,0.10609058896262076
+content_nlp_svd_032,content,32,positive_loading,2,tf,0.10305545001414886
+content_nlp_svd_032,content,32,positive_loading,3,005,0.07922391311511215
+content_nlp_svd_032,content,32,positive_loading,4,----,0.07683031102999013
+content_nlp_svd_032,content,32,positive_loading,5,---,0.07492566196318821
+content_nlp_svd_032,content,32,positive_loading,6,00,0.07443612679619811
+content_nlp_svd_032,content,32,positive_loading,7,0050,0.07364438339940309
+content_nlp_svd_032,content,32,positive_loading,8,投資,0.07347294554714484
+content_nlp_svd_032,content,32,positive_loading,9,050,0.07214574459649721
+content_nlp_svd_032,content,32,positive_loading,10,50,0.05972232327528777
+content_nlp_svd_032,content,32,positive_loading,11,===,0.056989305920977305
+content_nlp_svd_032,content,32,positive_loading,12,====,0.055809686927304265
+content_nlp_svd_032,content,32,negative_loading,1,了 ,-0.05560423984216942
+content_nlp_svd_032,content,32,negative_loading,2,關稅,-0.05302178381726683
+content_nlp_svd_032,content,32,negative_loading,3,..,-0.050383777534200695
+content_nlp_svd_032,content,32,negative_loading,4,億元,-0.04955889810142996
+content_nlp_svd_032,content,32,negative_loading,5,稅後,-0.04707085807467114
+content_nlp_svd_032,content,32,negative_loading,6,美國,-0.04223082905934988
+content_nlp_svd_032,content,32,negative_loading,7,子公司,-0.04030551323960249
+content_nlp_svd_032,content,32,negative_loading,8,子公,-0.04028175787074234
+content_nlp_svd_032,content,32,negative_loading,9,額 ,-0.04017430437629162
+content_nlp_svd_032,content,32,negative_loading,10,元，,-0.03941352848276976
+content_nlp_svd_032,content,32,negative_loading,11,中國,-0.03934012174090496
+content_nlp_svd_032,content,32,negative_loading,12,億元，,-0.039120860205601925
+content_nlp_svd_033,content,33,positive_loading,1,..,0.1180097204359163
+content_nlp_svd_033,content,33,positive_loading,2,...,0.0887735030017948
+content_nlp_svd_033,content,33,positive_loading,3,老頭,0.08002488214646288
+content_nlp_svd_033,content,33,positive_loading,4,護照,0.0798966626285338
+content_nlp_svd_033,content,33,positive_loading,5,etf,0.07814453746324339
+content_nlp_svd_033,content,33,positive_loading,6,tf,0.07706243838247151
+content_nlp_svd_033,content,33,positive_loading,7,台灣,0.07639072553168093
+content_nlp_svd_033,content,33,positive_loading,8,.. ,0.07552570713142608
+content_nlp_svd_033,content,33,positive_loading,9,，台,0.07472827282086826
+content_nlp_svd_033,content,33,positive_loading,10,... ,0.07307504356368412
+content_nlp_svd_033,content,33,positive_loading,11,海關,0.0719283233012023
+content_nlp_svd_033,content,33,positive_loading,12,女海關,0.07149330925855785
+content_nlp_svd_033,content,33,negative_loading,1,one,-0.08423837594914044
+content_nlp_svd_033,content,33,negative_loading,2,ww,-0.07992520067751545
+content_nlp_svd_033,content,33,negative_loading,3,/mon,-0.07010644837355064
+content_nlp_svd_033,content,33,negative_loading,4,oney,-0.06871885631301876
+content_nlp_svd_033,content,33,negative_loading,5,ney,-0.06869193985738738
+content_nlp_svd_033,content,33,negative_loading,6,mone,-0.06842223082099956
+content_nlp_svd_033,content,33,negative_loading,7,on,-0.06631619013368308
+content_nlp_svd_033,content,33,negative_loading,8,mon,-0.06465421233318716
+content_nlp_svd_033,content,33,negative_loading,9,ey,-0.06412798160928203
+content_nlp_svd_033,content,33,negative_loading,10,中國,-0.05801351573173476
+content_nlp_svd_033,content,33,negative_loading,11,斯拉,-0.05063649068879398
+content_nlp_svd_033,content,33,negative_loading,12,特斯,-0.05056658123015577
+content_nlp_svd_034,content,34,positive_loading,1,美元,0.09878946942058216
+content_nlp_svd_034,content,34,positive_loading,2,.5 ,0.07701871811861459
+content_nlp_svd_034,content,34,positive_loading,3,川普,0.07692392940380581
+content_nlp_svd_034,content,34,positive_loading,4,元，,0.0729729061262051
+content_nlp_svd_034,content,34,positive_loading,5,億美,0.06976764883980001
+content_nlp_svd_034,content,34,positive_loading,6,億美元,0.06754149853624623
+content_nlp_svd_034,content,34,positive_loading,7,台積,0.06451286182915866
+content_nlp_svd_034,content,34,positive_loading,8,積電,0.0618798158916849
+content_nlp_svd_034,content,34,positive_loading,9,台積電,0.061813952792604626
+content_nlp_svd_034,content,34,positive_loading,10,.5 +,0.05507223970105687
+content_nlp_svd_034,content,34,positive_loading,11,超(,0.052961966558951946
+content_nlp_svd_034,content,34,positive_loading,12,超(百萬,0.052961966558951946
+content_nlp_svd_034,content,34,negative_loading,1,% ,-0.07437189039356298
+content_nlp_svd_034,content,34,negative_loading,2,.00 ,-0.06816119452116595
+content_nlp_svd_034,content,34,negative_loading,3,.50 ,-0.0633467761136442
+content_nlp_svd_034,content,34,negative_loading,4,.00,-0.06108080867352548
+content_nlp_svd_034,content,34,negative_loading,5,.50,-0.05950656329309413
+content_nlp_svd_034,content,34,negative_loading,6,% 2,-0.058570983890299244
+content_nlp_svd_034,content,34,negative_loading,7,0% ,-0.05831234944766289
+content_nlp_svd_034,content,34,negative_loading,8,0%,-0.056142358334003654
+content_nlp_svd_034,content,34,negative_loading,9,p:/,-0.05248361075226556
+content_nlp_svd_034,content,34,negative_loading,10,ttp:,-0.05248361075226556
+content_nlp_svd_034,content,34,negative_loading,11,tp:/,-0.05248361075226556
+content_nlp_svd_034,content,34,negative_loading,12,p://,-0.05248361075226556
+content_nlp_svd_036,content,36,positive_loading,1,etf,0.10441525855967006
+content_nlp_svd_036,content,36,positive_loading,2,tf,0.10347441474667744
+content_nlp_svd_036,content,36,positive_loading,3,..,0.09774491441566166
+content_nlp_svd_036,content,36,positive_loading,4,et,0.08114314005652681
+content_nlp_svd_036,content,36,positive_loading,5,----,0.077454956315926
+content_nlp_svd_036,content,36,positive_loading,6,...,0.07532134935703826
+content_nlp_svd_036,content,36,positive_loading,7,---,0.07493398811567137
+content_nlp_svd_036,content,36,positive_loading,8,中國,0.06559332169238784
+content_nlp_svd_036,content,36,positive_loading,9,pn,0.06476301287714772
+content_nlp_svd_036,content,36,positive_loading,10,關稅,0.060054491774256244
+content_nlp_svd_036,content,36,positive_loading,11,png,0.05898068938233498
+content_nlp_svd_036,content,36,positive_loading,12,.png,0.058954417897124134
+content_nlp_svd_036,content,36,negative_loading,1,tru,-0.08002638710094649
+content_nlp_svd_036,content,36,negative_loading,2,ru,-0.0729727020801874
+content_nlp_svd_036,content,36,negative_loading,3,台幣,-0.07292164532373759
+content_nlp_svd_036,content,36,negative_loading,4, : :,-0.06551948565021869
+content_nlp_svd_036,content,36,negative_loading,5,ald,-0.06478251769127008
+content_nlp_svd_036,content,36,negative_loading,6,: : ,-0.06377191283603661
+content_nlp_svd_036,content,36,negative_loading,7,: :,-0.06373057966825249
+content_nlp_svd_036,content,36,negative_loading,8,升值,-0.06021770481906081
+content_nlp_svd_036,content,36,negative_loading,9,ld,-0.05919065582072249
+content_nlp_svd_036,content,36,negative_loading,10,trut,-0.058752505315776894
+content_nlp_svd_036,content,36,negative_loading,11,ruth,-0.058720975737391864
+content_nlp_svd_036,content,36,negative_loading,12,rut,-0.05864200449595355
+content_nlp_svd_037,content,37,positive_loading,1,. ,0.1118602945487046
+content_nlp_svd_037,content,37,positive_loading,2,sm,0.08243430894375062
+content_nlp_svd_037,content,37,positive_loading,3,..,0.07301082025985134
+content_nlp_svd_037,content,37,positive_loading,4,tsm,0.07206768713651716
+content_nlp_svd_037,content,37,positive_loading,5, : :,0.07157543418198492
+content_nlp_svd_037,content,37,positive_loading,6,: : ,0.06988498426480057
+content_nlp_svd_037,content,37,positive_loading,7,: :,0.06987291361859295
+content_nlp_svd_037,content,37,positive_loading,8,. --,0.05942160764313272
+content_nlp_svd_037,content,37,positive_loading,9,. -,0.05931971108654232
+content_nlp_svd_037,content,37,positive_loading,10, ts,0.05496017582702893
+content_nlp_svd_037,content,37,positive_loading,11,...,0.054195896599304266
+content_nlp_svd_037,content,37,positive_loading,12, tsm,0.05278560160284809
+content_nlp_svd_037,content,37,negative_loading,1,美元,-0.06429364026158152
+content_nlp_svd_037,content,37,negative_loading,2,本基金,-0.05892197858053715
+content_nlp_svd_037,content,37,negative_loading,3,台幣,-0.05823683315749766
+content_nlp_svd_037,content,37,negative_loading,4,本基,-0.05774735513877222
+content_nlp_svd_037,content,37,negative_loading,5,億美,-0.05729924885017407
+content_nlp_svd_037,content,37,negative_loading,6,益分配,-0.05531918318528984
+content_nlp_svd_037,content,37,negative_loading,7,收益分配,-0.055267777052151516
+content_nlp_svd_037,content,37,negative_loading,8,收益分,-0.055234584557357996
+content_nlp_svd_037,content,37,negative_loading,9,益分,-0.054702068797878464
+content_nlp_svd_037,content,37,negative_loading,10,) ,-0.0535568028021142
+content_nlp_svd_037,content,37,negative_loading,11,pho,-0.05343098690182637
+content_nlp_svd_037,content,37,negative_loading,12,億美元,-0.05336874490137065
+content_nlp_svd_038,content,38,positive_loading,1,----,0.21181010967155411
+content_nlp_svd_038,content,38,positive_loading,2,---,0.21101966240473066
+content_nlp_svd_038,content,38,positive_loading,3,美元,0.10796433108893477
+content_nlp_svd_038,content,38,positive_loading,4,億美,0.08914267712147152
+content_nlp_svd_038,content,38,positive_loading,5,億美元,0.08410202737282295
+content_nlp_svd_038,content,38,positive_loading,6,台幣,0.08076255530776318
+content_nlp_svd_038,content,38,positive_loading,7,0億,0.07630093182445559
+content_nlp_svd_038,content,38,positive_loading,8,0億美,0.06623188346354432
+content_nlp_svd_038,content,38,positive_loading,9,00億,0.06521967753709547
+content_nlp_svd_038,content,38,positive_loading,10,--,0.06403185587061778
+content_nlp_svd_038,content,38,positive_loading,11,0億美元,0.06159935982405828
+content_nlp_svd_038,content,38,positive_loading,12,--- ,0.06090597004343101
+content_nlp_svd_038,content,38,negative_loading,1,one,-0.07961311103148533
+content_nlp_svd_038,content,38,negative_loading,2,phon,-0.07122446371238557
+content_nlp_svd_038,content,38,negative_loading,3,hone,-0.07110491142331744
+content_nlp_svd_038,content,38,negative_loading,4,iph,-0.07106838616422056
+content_nlp_svd_038,content,38,negative_loading,5,ipho,-0.07104369450682596
+content_nlp_svd_038,content,38,negative_loading,6,hon,-0.0696615303188976
+content_nlp_svd_038,content,38,negative_loading,7,pho,-0.06957029342929515
+content_nlp_svd_038,content,38,negative_loading,8,etf,-0.06741739890404934
+content_nlp_svd_038,content,38,negative_loading,9,tf,-0.06516592555753294
+content_nlp_svd_038,content,38,negative_loading,10,one ,-0.06088910018167508
+content_nlp_svd_038,content,38,negative_loading,11,ph,-0.06009648323413129
+content_nlp_svd_038,content,38,negative_loading,12,ip,-0.05986548701807035
+content_nlp_svd_039,content,39,positive_loading,1,美債,0.11007631630730304
+content_nlp_svd_039,content,39,positive_loading,2, : :,0.09112142838585448
+content_nlp_svd_039,content,39,positive_loading,3,: : ,0.08802565985579894
+content_nlp_svd_039,content,39,positive_loading,4,: :,0.08801516697326493
+content_nlp_svd_039,content,39,positive_loading,5,？ ,0.08615222129553013
+content_nlp_svd_039,content,39,positive_loading,6,etf,0.08382869440833458
+content_nlp_svd_039,content,39,positive_loading,7,tf,0.08341001404603515
+content_nlp_svd_039,content,39,positive_loading,8,美國,0.06539669718547643
+content_nlp_svd_039,content,39,positive_loading,9,peg,0.06097435456231731
+content_nlp_svd_039,content,39,positive_loading,10,.jpe,0.0605869010388484
+content_nlp_svd_039,content,39,positive_loading,11,jpeg,0.0605614241896917
+content_nlp_svd_039,content,39,positive_loading,12,jpe,0.0605549430624678
+content_nlp_svd_039,content,39,negative_loading,1,tsm,-0.09187035474994251
+content_nlp_svd_039,content,39,negative_loading,2,.pn,-0.08585127814087856
+content_nlp_svd_039,content,39,negative_loading,3,.png,-0.08585127814087856
+content_nlp_svd_039,content,39,negative_loading,4,png,-0.08578413095506753
+content_nlp_svd_039,content,39,negative_loading,5,png ,-0.08541512301578534
+content_nlp_svd_039,content,39,negative_loading,6,ts,-0.0833876591338615
+content_nlp_svd_039,content,39,negative_loading,7,pn,-0.08223358535592543
+content_nlp_svd_039,content,39,negative_loading,8,sm,-0.08152130689069009
+content_nlp_svd_039,content,39,negative_loading,9,.p,-0.08133051581258152
+content_nlp_svd_039,content,39,negative_loading,10, ts,-0.06943016869090635
+content_nlp_svd_039,content,39,negative_loading,11,ng ,-0.06765571777291668
+content_nlp_svd_039,content,39,negative_loading,12,人，,-0.06399171972632221
+content_nlp_svd_040,content,40,positive_loading,1,美元,0.15168871993504104
+content_nlp_svd_040,content,40,positive_loading,2,億美,0.11094342276653882
+content_nlp_svd_040,content,40,positive_loading,3,億美元,0.10611624568639558
+content_nlp_svd_040,content,40,positive_loading,4,台幣,0.09930036716112585
+content_nlp_svd_040,content,40,positive_loading,5,0億美,0.08464051983207935
+content_nlp_svd_040,content,40,positive_loading,6,0億美元,0.07936812051810392
+content_nlp_svd_040,content,40,positive_loading,7,0億,0.07766850926547667
+content_nlp_svd_040,content,40,positive_loading,8,美債,0.07311528761917845
+content_nlp_svd_040,content,40,positive_loading,9,..,0.07187942248969037
+content_nlp_svd_040,content,40,positive_loading,10,升值,0.07026414723740645
+content_nlp_svd_040,content,40,positive_loading,11,00億美,0.06708424384568272
+content_nlp_svd_040,content,40,positive_loading,12,00億,0.06705352416832323
+content_nlp_svd_040,content,40,negative_loading,1,---,-0.1257206042330112
+content_nlp_svd_040,content,40,negative_loading,2,----,-0.12185758130421334
+content_nlp_svd_040,content,40,negative_loading,3,中國,-0.08608928033333357
+content_nlp_svd_040,content,40,negative_loading,4,tru,-0.0698073108976985
+content_nlp_svd_040,content,40,negative_loading,5,ru,-0.0632479430832413
+content_nlp_svd_040,content,40,negative_loading,6,tr,-0.061300873826474006
+content_nlp_svd_040,content,40,negative_loading,7,ruth,-0.05652910011364205
+content_nlp_svd_040,content,40,negative_loading,8,trut,-0.05630308448645175
+content_nlp_svd_040,content,40,negative_loading,9,rut,-0.056107570525229924
+content_nlp_svd_040,content,40,negative_loading,10,soci,-0.0560972715964557
+content_nlp_svd_040,content,40,negative_loading,11,ocia,-0.05600102611956242
+content_nlp_svd_040,content,40,negative_loading,12,oci,-0.05592008362925627
+content_nlp_svd_041,content,41,positive_loading,1,中國,0.10328070129013374
+content_nlp_svd_041,content,41,positive_loading,2,美元,0.09520317224746208
+content_nlp_svd_041,content,41,positive_loading,3,？ ,0.08318399480876144
+content_nlp_svd_041,content,41,positive_loading,4,美債,0.08314012420703691
+content_nlp_svd_041,content,41,positive_loading,5,. ,0.08166635153439014
+content_nlp_svd_041,content,41,positive_loading,6,台幣,0.07689560768258487
+content_nlp_svd_041,content,41,positive_loading,7,美國,0.0751838245377178
+content_nlp_svd_041,content,41,positive_loading,8,億美,0.06906267130701742
+content_nlp_svd_041,content,41,positive_loading,9,sm,0.068686320355481
+content_nlp_svd_041,content,41,positive_loading,10,億美元,0.06444792378740863
+content_nlp_svd_041,content,41,positive_loading,11,tsm,0.0618486342310915
+content_nlp_svd_041,content,41,positive_loading,12,0億,0.0614723845514176
+content_nlp_svd_041,content,41,negative_loading,1,台股,-0.08230008454583401
+content_nlp_svd_041,content,41,negative_loading,2,台積,-0.07017528149699885
+content_nlp_svd_041,content,41,negative_loading,3,指數,-0.06632913126830679
+content_nlp_svd_041,content,41,negative_loading,4,積電,-0.06592991192664029
+content_nlp_svd_041,content,41,negative_loading,5,台積電,-0.06396235795419564
+content_nlp_svd_041,content,41,negative_loading,6,股市,-0.06097209691687097
+content_nlp_svd_041,content,41,negative_loading,7,outu,-0.05627865587622686
+content_nlp_svd_041,content,41,negative_loading,8,yout,-0.05604027485686987
+content_nlp_svd_041,content,41,negative_loading,9,utu,-0.05576424558280451
+content_nlp_svd_041,content,41,negative_loading,10,下跌,-0.05365312876706081
+content_nlp_svd_041,content,41,negative_loading,11,點，,-0.053423639545033375
+content_nlp_svd_041,content,41,negative_loading,12,out,-0.05271811717120817
+content_nlp_svd_044,content,44,positive_loading,1, : :,0.1313772727792353
+content_nlp_svd_044,content,44,positive_loading,2,: : ,0.1284506777391943
+content_nlp_svd_044,content,44,positive_loading,3,: :,0.12842206750942356
+content_nlp_svd_044,content,44,positive_loading,4,斯拉,0.11460350186158505
+content_nlp_svd_044,content,44,positive_loading,5,特斯拉,0.11440355860520499
+content_nlp_svd_044,content,44,positive_loading,6,特斯,0.11433086976617969
+content_nlp_svd_044,content,44,positive_loading,7,馬斯克,0.10821616807059856
+content_nlp_svd_044,content,44,positive_loading,8,馬斯,0.10789415429781789
+content_nlp_svd_044,content,44,positive_loading,9,斯克,0.10718437533308077
+content_nlp_svd_044,content,44,positive_loading,10,[標,0.0820711524603904
+content_nlp_svd_044,content,44,positive_loading,11,標的] ,0.08204193388812529
+content_nlp_svd_044,content,44,positive_loading,12,標的],0.08204193388812529
+content_nlp_svd_044,content,44,negative_loading,1,. -,-0.06368979526960708
+content_nlp_svd_044,content,44,negative_loading,2,. --,-0.06366152529637956
+content_nlp_svd_044,content,44,negative_loading,3, : ,-0.05932320494061792
+content_nlp_svd_044,content,44,negative_loading,4, :,-0.059095338432623816
+content_nlp_svd_044,content,44,negative_loading,5,m-,-0.05645816499060802
+content_nlp_svd_044,content,44,negative_loading,6,: ,-0.05634336016752838
+content_nlp_svd_044,content,44,negative_loading,7, sm,-0.05584840684944895
+content_nlp_svd_044,content,44,negative_loading,8,y s,-0.05461591727409339
+content_nlp_svd_044,content,44,negative_loading,9,ung,-0.053017562155048825
+content_nlp_svd_044,content,44,negative_loading,10,sun,-0.052974085688200945
+content_nlp_svd_044,content,44,negative_loading,11,ams,-0.05274609210603294
+content_nlp_svd_044,content,44,negative_loading,12,sam,-0.05249122013737289
+content_nlp_svd_045,content,45,positive_loading,1,輝達,0.1473234283031543
+content_nlp_svd_045,content,45,positive_loading,2,仁勳,0.12709011681528162
+content_nlp_svd_045,content,45,positive_loading,3,黃仁勳,0.1265208518737785
+content_nlp_svd_045,content,45,positive_loading,4,黃仁,0.12593585182559897
+content_nlp_svd_045,content,45,positive_loading,5,nv,0.10973710118450122
+content_nlp_svd_045,content,45,positive_loading,6,idia,0.1024967533508072
+content_nlp_svd_045,content,45,positive_loading,7,nvid,0.10237024535559035
+content_nlp_svd_045,content,45,positive_loading,8,vidi,0.10226954041072607
+content_nlp_svd_045,content,45,positive_loading,9,nvi,0.10179741305326091
+content_nlp_svd_045,content,45,positive_loading,10,idi,0.10164616431092
+content_nlp_svd_045,content,45,positive_loading,11,vid,0.09597359474667602
+content_nlp_svd_045,content,45,positive_loading,12,dia,0.09573394764197664
+content_nlp_svd_045,content,45,negative_loading,1, : :,-0.12395877925014653
+content_nlp_svd_045,content,45,negative_loading,2,: : ,-0.12255934775037601
+content_nlp_svd_045,content,45,negative_loading,3,: :,-0.12247613488306289
+content_nlp_svd_045,content,45,negative_loading,4,台積,-0.07945027530491325
+content_nlp_svd_045,content,45,negative_loading,5,..,-0.0778321710636938
+content_nlp_svd_045,content,45,negative_loading,6,積電,-0.07487386751950616
+content_nlp_svd_045,content,45,negative_loading,7,台積電,-0.07361103910044561
+content_nlp_svd_045,content,45,negative_loading,8,...,-0.06201026262096308
+content_nlp_svd_045,content,45,negative_loading,9,outu,-0.061663327121155215
+content_nlp_svd_045,content,45,negative_loading,10,yout,-0.061290807551187716
+content_nlp_svd_045,content,45,negative_loading,11,utu,-0.060771489159479844
+content_nlp_svd_045,content,45,negative_loading,12,製程,-0.059420805094663666
+content_nlp_svd_046,content,46,positive_loading,1,.png,0.10498596513568745
+content_nlp_svd_046,content,46,positive_loading,2,.pn,0.10498596513568745
+content_nlp_svd_046,content,46,positive_loading,3,png,0.10496791463236953
+content_nlp_svd_046,content,46,positive_loading,4,png ,0.10440098787545246
+content_nlp_svd_046,content,46,positive_loading,5,pn,0.09627289237563467
+content_nlp_svd_046,content,46,positive_loading,6,.p,0.09004816933089371
+content_nlp_svd_046,content,46,positive_loading,7,ng ,0.085489202885124
+content_nlp_svd_046,content,46,positive_loading,8,0億,0.06487365670673646
+content_nlp_svd_046,content,46,positive_loading,9,00億,0.06310295391535292
+content_nlp_svd_046,content,46,positive_loading,10,ng,0.06285712091842499
+content_nlp_svd_046,content,46,positive_loading,11,濟部,0.0627180717933885
+content_nlp_svd_046,content,46,positive_loading,12,經濟部,0.06183631987222679
+content_nlp_svd_046,content,46,negative_loading,1,台幣,-0.08098851718173565
+content_nlp_svd_046,content,46,negative_loading,2,中國,-0.07811375367185876
+content_nlp_svd_046,content,46,negative_loading,3,晶片,-0.068520154697979
+content_nlp_svd_046,content,46,negative_loading,4,peg,-0.0654729633621994
+content_nlp_svd_046,content,46,negative_loading,5,jpe,-0.06546725030138242
+content_nlp_svd_046,content,46,negative_loading,6,jpeg,-0.06545102639475336
+content_nlp_svd_046,content,46,negative_loading,7,.jpe,-0.0654478395503118
+content_nlp_svd_046,content,46,negative_loading,8,peg ,-0.06514132055059058
+content_nlp_svd_046,content,46,negative_loading,9,eg ,-0.06458522312239694
+content_nlp_svd_046,content,46,negative_loading,10,eg,-0.06395251384243243
+content_nlp_svd_046,content,46,negative_loading,11,升值,-0.06237743701117477
+content_nlp_svd_046,content,46,negative_loading,12,tsm,-0.06192235801017549
+content_nlp_svd_050,content,50,positive_loading,1,中國,0.10074866542917184
+content_nlp_svd_050,content,50,positive_loading,2,5/,0.06526999524077765
+content_nlp_svd_050,content,50,positive_loading,3,？ ,0.0643719403027754
+content_nlp_svd_050,content,50,positive_loading,4,25/,0.06017380479566288
+content_nlp_svd_050,content,50,positive_loading,5,025/,0.05814400152805323
+content_nlp_svd_050,content,50,positive_loading,6,？ -,0.05372649658044947
+content_nlp_svd_050,content,50,positive_loading,7,？ --,0.0537177403817862
+content_nlp_svd_050,content,50,positive_loading,8,s.,0.05123459100851719
+content_nlp_svd_050,content,50,positive_loading,9, 中國,0.05041146523287608
+content_nlp_svd_050,content,50,positive_loading,10,----,0.050197141077222576
+content_nlp_svd_050,content,50,positive_loading,11,.a,0.049664330593647374
+content_nlp_svd_050,content,50,positive_loading,12,，中,0.049218189745449156
+content_nlp_svd_050,content,50,negative_loading,1,be,-0.0879547407792936
+content_nlp_svd_050,content,50,negative_loading,2,斯拉,-0.08037916077123733
+content_nlp_svd_050,content,50,negative_loading,3,特斯拉,-0.08019725453387996
+content_nlp_svd_050,content,50,negative_loading,4,特斯,-0.07994121481715544
+content_nlp_svd_050,content,50,negative_loading,5,馬斯克,-0.07904678081117679
+content_nlp_svd_050,content,50,negative_loading,6,馬斯,-0.07888520040700839
+content_nlp_svd_050,content,50,negative_loading,7,斯克,-0.07849494107455192
+content_nlp_svd_050,content,50,negative_loading,8,outu,-0.07124351845487052
+content_nlp_svd_050,content,50,negative_loading,9,yout,-0.07102959155993771
+content_nlp_svd_050,content,50,negative_loading,10,utu,-0.07054184130525215
+content_nlp_svd_050,content,50,negative_loading,11,out,-0.06788961603176855
+content_nlp_svd_050,content,50,negative_loading,12,基金,-0.06673135406187343

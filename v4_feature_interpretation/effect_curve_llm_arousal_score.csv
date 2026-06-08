@@ -1,0 +1,5 @@
+﻿feature,feature_value,mean_pred_hot_probability,mean_pred_comment_count
+llm_arousal_score,0.0,0.11473335402767852,61.20620124778055
+llm_arousal_score,1.0,0.11473335402767852,61.20620124778055
+llm_arousal_score,2.0,0.11509996443987747,61.38876705187887
+llm_arousal_score,3.0,0.11509996443987747,61.38876705187887
